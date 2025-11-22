@@ -16,8 +16,7 @@ It includes:
 - A clean and organized layout using Flexbox + Grid  
 
 **Note:**  
-This project only includes the **navbar and main body — the footer is not built**.  
-It is **not responsive** (no media queries).
+This project only includes the **navbar and main body — the footer is not built**.
 
 ---
 
