@@ -32,7 +32,7 @@ It is **not responsive** (no media queries).
 
 ## 📸 Preview
 
-[▶ Watch Full Video](https://github.com/user-attachments/assets/7fc34d13-02f5-44b5-8fa2-5cd018e41eaf)
+[▶ Watch Full Video](https://github.com/user-attachments/assets/3902808f-1474-4c32-b692-d9171c5cd369)
 
 ---
 
